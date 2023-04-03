@@ -1,4 +1,3 @@
-# How to get AccuWeather API key
 1. Get to AccuWeather API website
 > [https://developer.accuweather.com/](https://developer.accuweather.com/)
 2. Register as a new user
